@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pull Up - Баскетбольное сообщество</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.ico">
+</head>
+<body>
+    <!-- Навбар -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand text-warning fw-bold" href="#home">
+                <img src="logo.jpg" width="50px" height="50px" alt="Логотип Pull Up" style="border-radius: 30%;">
+                <i class="bi bi-basketball me-1"></i> Pull Up
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+                    data-bs-target="#mainNavbar" aria-controls="mainNavbar" 
+                    aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Главная</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#gallery">Галерея</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">О нас</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacts">Контакты</a>
+                    </li>
+                </ul>
+                <div class="d-flex ms-lg-3 mt-3 mt-lg-0">
+                    <a href="#contacts" class="btn btn-warning">Связаться</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Главная секция -->
+    <section id="home" class="section bg-dark text-white text-center">
+        <div class="container">
+            <h1 class="display-4 fw-bold mb-4">ПРОКАЧАЙ СВОЙ БАСКЕТБОЛ</h1>
+            <p class="lead mb-5">Pull Up — сообщество игроков, где рождаются чемпионы. Мы объединяем любителей и профессионалов, создавая пространство для роста и развития в мире баскетбола. Тренируйся с лучшими, участвуй в турнирах и двигайся к своим целям вместе с нами. Наше сообщество основано на принципах уважения, дисциплины и страсти к игре.</p>
+            <div class="text-center mb-4">
+                <div style="width: 150px; height: 150px; margin: 0 auto; background: var(--basketball-orange); border-radius: 50%; display: flex; align-items: center; justify-content: center; border: 3px solid #8B4513;">
+                    <img src="logo.jpg" width="100px" height="100px" alt="Логотип Pull Up" style="border-radius: 30%;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Галерея -->
+    <section id="gallery" class="section bg-light">
+        <div class="container col-md-6">
+            <h2 class="text-center fw-bold mb-5">Наши моменты</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="tren.jpg" class="img-fluid" alt="Тренер">
+                </div>
+                <div class="gallery-item">
+                    <img src="tim.jpg" class="img-fluid" alt="Турнир среди любителей">
+                </div>
+                <div class="gallery-item">
+                    <img src="2.jpg" class="img-fluid" alt="Наша команда">
+                </div>
+                <div class="gallery-item">
+                    <img src="1.jpg" class="img-fluid" alt="Наша команда">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- О нас -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <img src="4.jpg" alt="Тренировка команды" class="about-image">
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="fw-bold mb-4">Наша миссия</h2>
+                    <p class="lead">Баскетбольная медийная команда Санкт-Петербурга: показываем красивый баскет и веселимся вместе на тренировках.</p>
+                    <p>Мы создали Pull Up для тех, кто видит в баскетболе больше, чем просто игру. Это философия жизни, основанная на постоянном самосовершенствовании и командной работе. За 5 лет мы подготовили более 200 игроков, многие из которых стали участниками профессиональных клубов. Наши тренировки разработаны с учетом индивидуальных особенностей каждого спортсмена. Мы верим, что настоящий чемпион формируется не только на площадке, но и в повседневной жизни через дисциплину и упорство.</p>
+                <iframe src="https://yandex.ru/map-widget/v1/?um=constructor%3A502edaa1e741b1a4627796626c3aade193a2f53eb16b336a0fb9fc976fda979f&amp;source=constructor" width="610" height="525" frameborder="0" style="border-radius: 10%;"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты и форма -->
+    <section id="contacts" class="section bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <h2 class="fw-bold mb-4">Обратная связь</h2>
+                    <form id="contactForm">
+                        <div class="mb-3">
+                            <input type="text" class="form-control" placeholder="Ваше имя" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" class="form-control" placeholder="Ваш email" required>
+                        </div>
+                        <div class="mb-4">
+                            <textarea class="form-control" rows="4" placeholder="Ваше сообщение" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-warning px-4 py-2">Отправить</button>
+                    </form>
+                </div>
+                <div class="col-lg-6 d-flex align-items-center">
+                    <div class="w-100">
+                        <h2 class="fw-bold mb-4">Контакты</h2>
+                        <ul class="list-unstyled fs-5">
+                            <li class="mb-3">
+                                <i class="bi bi-telephone me-2 text-warning"></i>
+                                <a href="tel:+78121234567" class="text-decoration-none text-dark">+7 (999) 999 99 99</a>
+                            </li>
+                            <li class="mb-3">
+                                <i class="bi bi-envelope me-2 text-warning"></i>
+                                <a href="mailto:info@pullup-basket.ru" class="text-decoration-none text-dark">info@pullup-basket.ru</a>
+                            </li>
+                            <li class="mb-3">
+                                <i class="bi bi-geo-alt me-2 text-warning"></i>
+                                <span>г. Санкт-Петербург, ул. Большая Морская, д.67</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 mb-4 mb-md-0">
+                    <h5 class="text-warning fw-bold mb-3">Pull Up</h5>
+                    <p>Баскетбольное сообщество для тех, кто стремится к вершинам. Тренируйся с профессионалами и становись лучше каждый день.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="mb-3">
+                        <a href="https://clck.ru/37LcqD" class="social-icon me-2" target="_blank">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+                        <a href="https://t.me/pullupteam" class="social-icon" target="_blank">
+                            <i class="bi bi-telegram"></i>
+                        </a>
+                    </div>
+                    <p class="mb-0">&copy; 2025 Pull Up. Все права защищены.</p>
+                </div>
+            </div>
+            <hr class="my-4 bg-light">
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Плавная прокрутка -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Плавная прокрутка для всех якорных ссылок
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        const navbarHeight = document.querySelector('.navbar').offsetHeight;
+                        const targetPosition = targetElement.getBoundingClientRect().top + window.pageYOffset - navbarHeight;
+                        
+                        window.scrollTo({
+                            top: targetPosition,
+                            behavior: 'smooth'
+                        });
+                        
+                        // Закрытие мобильного меню после клика
+                        const navbarCollapse = document.querySelector('.navbar-collapse');
+                        if (navbarCollapse.classList.contains('show')) {
+                            const bsCollapse = bootstrap.Collapse.getInstance(navbarCollapse);
+                            if (bsCollapse) bsCollapse.hide();
+                        }
+                    }
+                });
+            });
+            
+            // Валидация формы
+            const contactForm = document.getElementById('contactForm');
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    const emailInput = this.querySelector('input[type="email"]');
+                    const emailValue = emailInput.value;
+                    
+                    if (!emailValue.includes('@')) {
+                        alert('Пожалуйста, введите корректный email (должен содержать @)');
+                        return;
+                    }
+                    
+                    alert('Спасибо за ваше сообщение! Мы скоро с вами свяжемся.');
+                    this.reset();
+                });
+            }
+        });
+    </script>
+</body>
+</html>
